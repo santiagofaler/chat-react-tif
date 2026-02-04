@@ -1,0 +1,49 @@
+.app {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  background-color: #f0f0f0;
+}
+
+.chat-list {
+  width: 25%;
+  background-color: #cfe8e4;
+  padding: 10px;
+}
+
+.chat-window {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background-color: #4a6fa5;
+  padding: 10px;
+}
+
+.chat-window h2 {
+  color: rgb(0, 0, 0);
+  margin-bottom: 10px;
+}
+
+.messages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .chat-list {
+    width: 100%;
+    height: auto;
+  }
+
+  .chat-window {
+    width: 100%;
+    height: auto;
+  }
+}
